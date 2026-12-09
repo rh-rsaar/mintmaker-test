@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1796198050
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1796766406
 
 RUN dnf -y install cargo
 
